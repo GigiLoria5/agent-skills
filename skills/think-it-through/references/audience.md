@@ -6,9 +6,8 @@ done, why, and which choices shaped it. Its structure and depth follow the task.
 A product card explains the operational problem and intended outcome to a reader
 who does not need the implementation.
 
-Preserve the destination's language unless requested otherwise. Language alone
-does not establish the audience. The example below is fictional; it is not a
-template to fill mechanically.
+Preserve the destination's language unless requested otherwise. Choose the
+audience separately. The examples below are fictional.
 
 ## Product or business task
 
@@ -89,6 +88,26 @@ decision, or next action.
 Add an implementation plan when requested, following the planning guidance. The
 reference can develop from an initial idea into a record of the completed work
 without losing the reasoning that makes it useful later.
+
+## The same decision in a personal note and a local plan
+
+### Personal Notion note
+
+> An export failed even though the dashboard showed the account as connected.
+> The dashboard used the last successful connection. The access check will use
+> the provider's current status. If the provider is unavailable, access remains
+> unknown.
+
+### Local implementation plan
+
+> Keep the client refactor as the first branch. In the access-check branch,
+> replace the cached connection lookup with the provider status call and verify
+> the allowed, denied, and unavailable responses. The dashboard branch depends
+> on that result and displays unavailable as unknown.
+
+When revising an existing plan, update the affected slices in place. Carry
+forward the plan's language, branch boundaries, and dependencies that still
+apply.
 
 ## When both versions are wanted
 

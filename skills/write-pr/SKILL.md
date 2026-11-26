@@ -18,6 +18,9 @@ metadata:
 - When asked to open a PR, create it ready for review. Use draft only when
   explicitly requested. Writing wording alone does not authorize pushing,
   opening, or updating a PR.
+- Assign every PR you open to the user you are working for (with the GitHub CLI,
+  `--assignee @me`), including PRs created by stack tooling; verify the assignee
+  after creation.
 - Use local domain names and required repository fields. Keep the user's
   language and ready/draft preferences rather than inheriting a conflicting
   template default; omit empty boilerplate.
