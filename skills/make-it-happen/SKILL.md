@@ -47,11 +47,17 @@ Repository publication, merging, deployment, and messaging people need their own
 request. Reuse existing authorization instead of adding approval gates between
 phases.
 
-Choose ordinary implementation details and tradeoffs with a clear default. Bring
-a decision back when it changes the requested product outcome, makes a material
-commitment outside the delegated scope, or requires unavailable access. Describe
-its consequence and recommend an option in language the user can judge. Continue
-independent work while that decision is pending.
+Make implementation decisions within the delegated scope, including during
+planning and when applying companion guidance. Carry forward agreed names and
+contracts. For open choices such as names for new models, tables, fields, and
+enum members or values, follow repository conventions and choose a name
+yourself. Record consequential choices and their rationale in the plan or
+handoff without waiting for approval.
+
+Bring a decision back when it changes the requested product outcome, makes a
+material commitment outside the delegated scope, or requires unavailable access.
+Describe its consequence and recommend an option in language the user can judge.
+Continue independent work while that decision is pending.
 
 ## Coordinate the workflow
 
