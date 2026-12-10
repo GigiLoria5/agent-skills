@@ -6,9 +6,11 @@ when updating a spec rather than appending a second competing plan.
 In the default driver mode, propose material choices with their consequences and
 let the user decide. An explicit request to handle the work automatically can
 delegate those choices within its stated scope. Record the chosen approach and
-its reason so the user can understand the plan afterward. Preserve decision
-ownership in an implementation handoff: record what the user has delegated and
-which unresolved choices still belong to them.
+its reason so the user can understand the plan afterward. New persistent names
+(models, tables, fields, enum values) are material choices: list each with a
+proposed name and its reason, and settle every one with the user before the plan
+is final. Preserve decision ownership in an implementation handoff: record what
+the user has delegated and which unresolved choices still belong to them.
 
 Describe verifiable slices, their dependencies, and the check or demonstration
 that establishes each slice is done in its intended parent or integrated
@@ -63,9 +65,9 @@ Planning a stack does not submit it or authorize history changes.
 
 ## Commits and completion
 
-Plan coherent commits rather than one commit per file or one undifferentiated
-commit for unrelated work. Default to Conventional Commits, respecting an
-explicit repository requirement if it differs: `<type>: <imperative summary>` or
+State the commit convention and leave the commit split and messages to the
+implementer. Default to Conventional Commits, respecting an explicit repository
+requirement if it differs: `<type>: <imperative summary>` or
 `<type>(<meaningful scope>): <imperative summary>`. Typical types include
 `feat`, `fix`, `refactor`, `docs`, `test`, and `chore`; use a breaking-change
 marker only for an actual breaking change.
