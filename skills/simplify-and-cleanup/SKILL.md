@@ -69,6 +69,12 @@ while leaving that decision open.
 - Share logic when it expresses the same rule and should change together.
   Similar snippets serving different concepts may remain separate. Do not
   extract an abstraction merely to eliminate a little repetition.
+- Replace literals that restate an existing enum member or constant (statuses,
+  reasons, kinds) with the named symbol, in production code and tests. When the
+  same domain literal repeats across the scoped files, use the constant that
+  owns it, or add one next to the owning code.
+- Question each new field, parameter, status, or endpoint: if nothing consumes
+  it, flag it for removal.
 - Simplify related test setup and duplicated scenarios where they prove the same
   behavior. Preserve distinct coverage of side effects, transitions, and failure
   paths; fewer tests is not an objective by itself.
@@ -87,7 +93,18 @@ wrong branch; a generic word or merely checking for a non-empty string is
 usually insufficient. Preserve coverage of branch precedence, dynamic values,
 and the empty/no-error result. Keep exact literal assertions when the wording
 itself is an explicit requirement or external contract; a shared constant checks
-message selection, not the correctness of its text.
+message selection, not the correctness of its text. Assert statuses and kinds
+against the enum member, not its string value.
+
+### Trim user-facing copy
+
+Review new labels, tags, tooltips, alerts, and messages. Each line must carry a
+fact the user needs. Flag lines that restate what the label or status already
+says, explain the mechanism or a consequence, tell the user what to do when
+obvious, name internal systems, or wrap facts in headings and periods nobody
+needs. Copy is output: propose the shorter version for approval rather than
+applying it silently, and follow the repository's or user's copy rules when
+available.
 
 ## 2. Cleanup
 

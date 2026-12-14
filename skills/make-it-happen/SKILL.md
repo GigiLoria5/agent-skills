@@ -101,10 +101,11 @@ standards as driver mode.
    use ignored local Markdown unless another destination was selected, and keep
    an external technical card and product card distinct.
 3. **Implement:** Follow repository conventions and applicable implementation
-   skills. Build and verify one useful slice at a time. Fix failures within
-   scope, and keep requirements, plan, and relevant documentation consistent
-   with the result. A missing tool or failing check is a limit to report, not
-   evidence of success.
+   skills. Keep the simplest solution that meets the requirement, even when the
+   plan described more. Build and verify one useful slice at a time. Fix
+   failures within scope, and keep requirements, plan, and relevant
+   documentation consistent with the result. A missing tool or failing check is
+   a limit to report, not evidence of success.
 4. **Review — `cto-code-review`:** Review the completed change at an appropriate
    depth. This invocation explicitly delegates selection and execution for
    supported correctness fixes and behavior-preserving improvements within the

@@ -17,6 +17,15 @@ the project leaves a decision open; they do not prescribe a framework or stack.
   concepts with real consumers; avoid broad constants modules and tiny wrappers
   that add navigation without meaning. Similar code for different concepts need
   not be forced into one abstraction.
+- Treat the plan as a hypothesis. Before building a planned field, status,
+  endpoint, or UI element, confirm a consumer; when implementation shows a
+  simpler route meets the same requirement, take it, record the cut in the plan,
+  and report it. A new endpoint or payload shape not agreed in the plan is a
+  decision to bring back.
+- Refer to domain values through their existing enum members and constants, in
+  production code and tests alike; never repeat their literal values.
+- Keep user-facing copy minimal: each line carries a fact the user needs, with
+  no restatement, mechanism, obvious instruction, or internal system name.
 - Use clear names and direct control flow. Keep derived state derived. Give each
   rule one authoritative home rather than duplicating business logic between
   interfaces or layers.

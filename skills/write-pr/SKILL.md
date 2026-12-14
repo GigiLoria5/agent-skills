@@ -41,13 +41,18 @@ capability or corrected behavior at feature level; do not pack implementation
 steps into the opening. Put a consequential mechanism in a note only when it
 needs explanation.
 
-Include another detail only when it helps the reviewer:
+Include another detail only when it is one of these:
 
-- Understand a meaningful behavior or scope boundary the opening or demo leaves
-  unclear.
-- Assess a non-obvious decision, constraint, risk, or tradeoff.
-- Take a required review, deployment, or migration action.
-- Assess a specific unresolved risk using evidence or a verification limitation.
+- A known gap or accepted risk the reviewer should weigh.
+- A change to existing behavior that users or other code relied on.
+- A non-obvious decision whose alternative a reviewer would likely propose.
+- A required review, deployment, or migration action.
+
+Leave out, even when accurate: definitions of domain terms, lists of statuses or
+states, how UI copy or tooltips read (the demo shows it), which code shares
+what, and merge conflicts with other PRs. When the PR extends a feature from an
+earlier PR, link that PR. When revising a description, change only what the new
+diff changed; do not grow the notes.
 
 The diff already shows moved helpers, shared constants, changed methods,
 imports, and API calls. Omit those implementation steps unless their consequence

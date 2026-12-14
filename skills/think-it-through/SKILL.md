@@ -77,6 +77,14 @@ confidence percentages, or a fixed Q/GUESS format. A concrete example can
 clarify a tradeoff faster than another abstract question. Challenge assumptions
 that affect the outcome, without making the user defend every detail.
 
+Press on simplicity, including the user's own choices. For each choice, name the
+simplest version that meets the goal and say what it would drop. When two
+similar cases get different logic, default to one shared rule unless a real
+difference justifies two. Every new field, status, endpoint, or UI element must
+name who uses it; without a consumer, propose cutting it. List each new or
+changed API endpoint and payload field explicitly, reusing an existing one
+first, and agree that list before implementation.
+
 Establish who benefits, the problem, desired behavior, meaningful constraints,
 and what success looks like to the extent this change needs them. Make
 boundaries clear when scope could drift. Reuse settled decisions instead of
