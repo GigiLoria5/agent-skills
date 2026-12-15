@@ -162,8 +162,13 @@ approach, not routine compression. Compaction does not refund spent usage.
 Use focused fresh-context subagents for independent research or review when
 useful and available. Pass the bounded task, relevant source pointers, and
 needed decisions rather than the whole conversation; request compact findings
-and evidence, and inspect their results. Subagents also consume usage: avoid
-duplicating the same investigation or delegating trivial sequential steps.
+and evidence, and inspect their results. Before sending a brief, check that
+every example in it obeys the rules stated beside it: a subagent given a rule
+and a contradicting example has to guess which one you meant. When the brief
+changes a contract (an API type, a serializer field, a shared constant), ask for
+every consumer's tests, not only the files the subagent touched. Subagents also
+consume usage: avoid duplicating the same investigation or delegating trivial
+sequential steps.
 
 ## Hand back an understandable result
 

@@ -23,7 +23,9 @@ Use the current task, linked spec, actual diff, review decisions, and
 verification results. For a different session, read the supplied session or
 handoff rather than inventing its history. Inspect known documentation links and
 repository navigation enough to propose plausible targets without asking the
-user to find facts already available to you.
+user to find facts already available to you. When the task has a known card or
+spec, read it and list its outdated or missing passages in the shortlist, so the
+user chooses from concrete gaps rather than document names.
 
 In **driver mode**, ask which specs and relevant documents the user wants
 updated and what they want recorded. Offer a short, grounded shortlist when

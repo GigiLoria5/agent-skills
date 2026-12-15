@@ -60,6 +60,11 @@ while leaving that decision open.
   `get` function that also mutates data. Rename to communicate the real
   behavior, following local conventions. Treat public names as contracts; flag
   renames that would change an interface rather than silently breaking callers.
+  Flag names broader than what they hold, such as a generic `Reason` enum whose
+  every value belongs to one domain.
+- When the requirement got simpler during the task (a value computed per item
+  became one per group), reshape the code to the new rule: remove the per-item
+  computation, comparisons, and data loaded only for them.
 - Remove pass-through layers and speculative extension machinery when doing so
   preserves the required contracts. A single implementation invites scrutiny; it
   does not by itself invalidate a useful architectural boundary.
@@ -102,7 +107,9 @@ Review new labels, tags, tooltips, alerts, and messages. Each line must carry a
 fact the user needs. Flag lines that restate what the label or status already
 says, explain the mechanism or a consequence, tell the user what to do when
 obvious, name internal systems, or wrap facts in headings and periods nobody
-needs. Copy is output: propose the shorter version for approval rather than
+needs. Flag a message shaped as `label: value` when a sentence with the data
+inside reads better ("Report for March 2026 missing", not "Missing report: March
+2026"). Copy is output: propose the shorter version for approval rather than
 applying it silently, and follow the repository's or user's copy rules when
 available.
 
@@ -114,7 +121,8 @@ implementation.
 
 - Delete captions that restate, announce, or anticipate the code: what the next
   line does, how a branch works, or a routine description on every function and
-  class. Test names should explain behavior without narrating the setup.
+  class, including a docstring that only turns the function name into a
+  sentence. Test names should explain behavior without narrating the setup.
 - Identify test scenarios through descriptive test names or framework-supported
   case IDs rather than comments labeling each row: for example, pytest `ids` or
   `pytest.param(id=...)`, or named Vitest/Jest table cases. Follow the local
