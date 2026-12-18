@@ -28,18 +28,19 @@ metadata:
 ## Understand, then select
 
 Read the actual diff and enough context to understand the change. Describe the
-current PR's contribution, using an earlier PR link for shared stack context.
-Rewrite around the final implementation when scope changes.
+current PR's contribution. Rewrite around the final implementation when scope
+changes.
 
 For stacked delivery, follow the stack checks below before creating a PR.
 
 Open with one short sentence stating what the PR enables or fixes. Add a second
-only when it supplies essential context. Attach an available demo, screenshot,
-or source card when useful. A clear opening and demo may be the whole
-description. Prefer openings such as “Adds…”, “Fixes…”, or “Makes…”. State the
-capability or corrected behavior at feature level; do not pack implementation
-steps into the opening. Put a consequential mechanism in a note only when it
-needs explanation.
+only when it supplies essential context. Attach an available demo or screenshot
+when useful. Link a card only when the user supplies it for the PR; never link
+their personal or technical working notes. A clear opening and demo may be the
+whole description. Prefer openings such as “Adds…”, “Fixes…”, or “Makes…”. State
+the capability or corrected behavior at feature level; do not pack
+implementation steps into the opening. Put a consequential mechanism in a note
+only when it needs explanation.
 
 Include another detail only when it is one of these:
 
@@ -50,9 +51,10 @@ Include another detail only when it is one of these:
 
 Leave out, even when accurate: definitions of domain terms, lists of statuses or
 states, how UI copy or tooltips read (the demo shows it), which code shares
-what, and merge conflicts with other PRs. When the PR extends a feature from an
-earlier PR, link that PR. When revising a description, change only what the new
-diff changed; do not grow the notes.
+what, merge conflicts with other PRs, and "Builds on #…" or other links to the
+parent PR in a stack, which the stack already shows. When the PR extends a
+feature from an earlier PR outside its stack, link that PR. When revising a
+description, change only what the new diff changed; do not grow the notes.
 
 The diff already shows moved helpers, shared constants, changed methods,
 imports, and API calls. Omit those implementation steps unless their consequence

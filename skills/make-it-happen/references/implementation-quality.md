@@ -32,6 +32,10 @@ the project leaves a decision open; they do not prescribe a framework or stack.
 - Let code communicate ordinary mechanics. Keep comments for essential intent,
   constraints, or surprising decisions, instead of captions and routine
   descriptions of every function. Remove unused scaffolding and debug leftovers.
+- When a change invalidates state the user's environment already consumed
+  (applied migrations, generated files, caches, seeded data), realign it
+  yourself in the same step. Ask first only when realigning would drop data or
+  its outcome is uncertain.
 
 ## Make contracts precise
 
