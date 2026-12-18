@@ -158,13 +158,19 @@ instead of claiming stacked delivery succeeded.
 Treat generated titles and bodies as initial text. After submission or linking,
 apply this skill to each requested PR's actual contribution, preserve required
 stack links or helper metadata, and verify the saved wording. Recheck after
-resubmission in case it was regenerated. A wording-only request does not
-authorize pushing, opening, linking, or submitting PRs.
+resubmission in case it was regenerated. After code moves between stacked
+branches (a split, a restack, or a commit moved to another branch), reread each
+affected PR's current diff against its parent and rewrite any title or note that
+describes code now in another PR. A wording-only request does not authorize
+pushing, opening, linking, or submitting PRs.
 
 ## Title
 
-Use `<type>: <imperative summary>`, with an optional meaningful scope:
-`<type>(<scope>): <summary>`. Choose the appropriate Conventional Commit type,
-such as `feat`, `fix`, `refactor`, `perf`, `chore`, `build`, `ci`, `docs`,
-`test`, `style`, or `revert`. Name the main change; leave rollout locations and
-secondary changes to the description. No trailing period.
+Use `<type>: <imperative summary>`, with an optional scope naming a feature or
+domain area: `<type>(<scope>): <summary>`. An application, package, or
+repository name is not a scope; omit the scope when no feature area fits. Choose
+the appropriate Conventional Commit type, such as `feat`, `fix`, `refactor`,
+`perf`, `chore`, `build`, `ci`, `docs`, `test`, `style`, or `revert`. Name the
+main change; leave rollout locations and secondary changes to the description.
+Keep it short, about eight words or fewer: `feat: add CSV export for invoices`,
+not a sentence explaining who uses the export or why. No trailing period.
