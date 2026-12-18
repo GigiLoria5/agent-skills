@@ -51,10 +51,11 @@ Include another detail only when it is one of these:
 
 Leave out, even when accurate: definitions of domain terms, lists of statuses or
 states, how UI copy or tooltips read (the demo shows it), which code shares
-what, merge conflicts with other PRs, and "Builds on #…" or other links to the
-parent PR in a stack, which the stack already shows. When the PR extends a
-feature from an earlier PR outside its stack, link that PR. When revising a
-description, change only what the new diff changed; do not grow the notes.
+what, merge conflicts with other PRs, and any stack framing the stack already
+shows: position ("First PR of…"), "Builds on #…", or other references to PRs in
+the same stack. When the PR extends a feature from an earlier PR outside its
+stack, link that PR. When revising a description, change only what the new diff
+changed; do not grow the notes.
 
 The diff already shows moved helpers, shared constants, changed methods,
 imports, and API calls. Omit those implementation steps unless their consequence
