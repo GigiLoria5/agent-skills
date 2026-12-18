@@ -80,9 +80,25 @@ while leaving that decision open.
   owns it, or add one next to the owning code.
 - Question each new field, parameter, status, or endpoint: if nothing consumes
   it, flag it for removal.
-- Simplify related test setup and duplicated scenarios where they prove the same
-  behavior. Preserve distinct coverage of side effects, transitions, and failure
-  paths; fewer tests is not an objective by itself.
+
+### Consolidate tests
+
+For every test file the scope touches, review the whole class or module, not
+only the added lines: redundant tests usually pair a new test with an older one.
+
+- Map each test to the rule or branch it exercises. Tests exercising the same
+  rule are merge candidates, whatever their names or setup.
+- Delete a test another one subsumes: same code path, assertions a subset of the
+  other's.
+- Merge scenarios that share the action into one arrange/act/assert with each
+  variant as a sibling row (one upsert over rows differing by one key field
+  each). Parametrize when each variant needs its own action.
+- Make each test kill the mutant: it fails when the rule it covers is broken.
+  Vary only the field under test, building the rest from fixed values rather
+  than a factory that randomizes several fields at once. Assert both what must
+  change and what must stay unchanged. Make the act actually reach the path
+  under test (an upsert that hits an existing row, not an empty table).
+- Keep distinct coverage of side effects, transitions, and failure paths.
 
 ### Avoid brittle copy assertions
 
@@ -206,7 +222,9 @@ do not weaken assertions to make it pass. Refactoring setup or updating a mock
 after removing an internal helper can be legitimate, provided the same
 behavioral assertions and coverage remain intact. Replacing duplicated copy with
 a shared constant or focused keyword match is legitimate when it preserves the
-behavioral distinction being tested, as described above.
+behavioral distinction being tested, as described above. When a test compares
+query results with an ordered list, order the query by a full key so the
+comparison is stable.
 
 Finish with a concise account of substantive simplifications and verification.
 Include any behavior changes left for discussion, with their trigger and impact.
