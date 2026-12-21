@@ -68,8 +68,9 @@ Planning a stack does not submit it or authorize history changes.
 ## Commits and completion
 
 State the commit convention and leave the commit split and messages to the
-implementer. Default to Conventional Commits, respecting an explicit repository
-requirement if it differs: `<type>: <imperative summary>` or
+implementer. Default to Conventional Commits in English, even when the
+repository history uses another language, respecting an explicit user or
+repository requirement if it differs: `<type>: <imperative summary>` or
 `<type>(<meaningful scope>): <imperative summary>`. Typical types include
 `feat`, `fix`, `refactor`, `docs`, `test`, and `chore`; use a breaking-change
 marker only for an actual breaking change.

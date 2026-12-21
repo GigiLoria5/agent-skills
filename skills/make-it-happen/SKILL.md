@@ -54,6 +54,11 @@ enum members or values, follow repository conventions and choose a name
 yourself. Record consequential choices and their rationale in the plan or
 handoff without waiting for approval.
 
+When the brief contradicts an older decision recorded in the repository, follow
+the brief and name the superseded decision in the PR. Bring it back instead when
+the record looks newer than the brief or belongs to someone outside the
+delegation.
+
 Bring a decision back when it changes the requested product outcome, makes a
 material commitment outside the delegated scope, or requires unavailable access.
 Describe its consequence and recommend an option in language the user can judge.
@@ -95,11 +100,13 @@ standards as driver mode.
 2. **Plan:** Inspect repository guidance and existing code. Define verifiable
    slices in their intended parent or integrated context, their branch/PR
    boundaries, dependencies, and a suitable validation approach. Default to
-   Conventional Commits unless the repository requires another format. Record
-   why a material approach was selected and update the plan when new evidence
-   changes a dependency. Follow `think-it-through`'s plan-destination guidance:
-   use ignored local Markdown unless another destination was selected, and keep
-   an external technical card and product card distinct.
+   Conventional Commits written in English, even when the repository history
+   uses another language, unless the user or the repository requires another
+   format or language. Record why a material approach was selected and update
+   the plan when new evidence changes a dependency. Follow `think-it-through`'s
+   plan-destination guidance: use ignored local Markdown unless another
+   destination was selected, and keep an external technical card and product
+   card distinct.
 3. **Implement:** Follow repository conventions and applicable implementation
    skills. Keep the simplest solution that meets the requirement, even when the
    plan described more. Build and verify one useful slice at a time. Commit each
