@@ -66,8 +66,10 @@ authorized flow.
 
 Use the repository's documentation placement rules. Stable behavior belongs in
 its maintained docs, a consequential architectural decision may warrant an ADR,
-and provisional observations should remain provisional. Do not document what the
-code, tests, or existing docs already make sufficiently clear.
+and provisional observations should remain provisional. State an external
+system's behavior only from a source or an observation; word an inference as
+what was observed, not as fact, in docs and code comments alike. Do not document
+what the code, tests, or existing docs already make sufficiently clear.
 
 ## Propose useful lessons
 
